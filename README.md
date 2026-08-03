@@ -147,38 +147,32 @@ My approach is to contribute with intention: small, thoughtful improvements, rea
 
 <hr />
 
-## Connect
-
-If you are working on systems, AI products, applied research, or backend infrastructure, I am interested in connecting.
-
-- GitHub: https://github.com/legit-use
-- LinkedIn: https://linkedin.com/in/yourprofile
-- Portfolio: https://yourportfolio.com
-- Email: your.email@example.com
-
-<hr />
-
 ## GitHub Snapshot
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=legit-use&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=legit-use&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=legit-use&bg_color=0d1117&color=58a6ff&line=79c0ff&point=ffffff&hide_border=true" alt="Contribution graph" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=legit-use&style=flat-square&color=0e75b6" alt="Profile views" />
+  <svg width="860" height="320" viewBox="0 0 860 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub profile snapshot">
+    <rect width="860" height="320" rx="18" fill="#0d1117"></rect>
+    <rect x="28" y="24" width="804" height="272" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"></rect>
+    <circle cx="68" cy="62" r="8" fill="#f85149"></circle>
+    <circle cx="96" cy="62" r="8" fill="#d29922"></circle>
+    <circle cx="124" cy="62" r="8" fill="#2ea043"></circle>
+    <rect x="48" y="104" width="180" height="24" rx="8" fill="#1f2937"></rect>
+    <rect x="48" y="142" width="240" height="18" rx="8" fill="#21262d"></rect>
+    <rect x="48" y="176" width="320" height="18" rx="8" fill="#21262d"></rect>
+    <rect x="48" y="214" width="150" height="18" rx="8" fill="#21262d"></rect>
+    <rect x="430" y="104" width="180" height="80" rx="12" fill="#1f2937"></rect>
+    <rect x="628" y="104" width="180" height="80" rx="12" fill="#1f2937"></rect>
+    <rect x="430" y="208" width="378" height="56" rx="12" fill="#1f2937"></rect>
+    <text x="450" y="142" fill="#58a6ff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="600">Core Focus</text>
+    <text x="648" y="142" fill="#58a6ff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="600">Systems</text>
+    <text x="450" y="244" fill="#c9d1d9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18">AI · Backend · Data · IoT</text>
+  </svg>
 </div>
 
 <hr />
 
 ## Visual Direction
+
 
 - Fonts: Inter, Segoe UI, SF Pro Text, or IBM Plex Sans
 - Banner style: dark, minimal, geometric, with a subtle technical motif
