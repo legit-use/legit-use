@@ -4,9 +4,7 @@
 <!-- Replace with your email: your.email@example.com -->
 <!-- Replace with your banner image path or URL -->
 
-<div align="center">
-  <img src="https://via.placeholder.com/1600x420.png?text=Banner+Placeholder" alt="Banner placeholder" width="100%" style="border-radius: 16px;" />
-</div>
+
 
 <p align="center">
   <svg width="740" height="96" viewBox="0 0 740 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Typing animation">
@@ -24,15 +22,7 @@
   AI Engineer · Software Engineer · Backend Developer · IoT Developer
 </p>
 
-<p align="center">
-  <a href="https://github.com/legit-use">GitHub</a>
-  ·
-  <a href="https://linkedin.com/in/yourprofile">LinkedIn</a>
-  ·
-  <a href="https://yourportfolio.com">Portfolio</a>
-  ·
-  <a href="mailto:your.email@example.com">Email</a>
-</p>
+
 
 <hr />
 
@@ -145,31 +135,7 @@ I am interested in open-source work that is practical, minimal, and well-documen
 
 My approach is to contribute with intention: small, thoughtful improvements, readable implementation, and a strong focus on usefulness over hype.
 
-<hr />
 
-## GitHub Snapshot
-
-<div align="center">
-  <svg width="860" height="320" viewBox="0 0 860 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub profile snapshot">
-    <rect width="860" height="320" rx="18" fill="#0d1117"></rect>
-    <rect x="28" y="24" width="804" height="272" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"></rect>
-    <circle cx="68" cy="62" r="8" fill="#f85149"></circle>
-    <circle cx="96" cy="62" r="8" fill="#d29922"></circle>
-    <circle cx="124" cy="62" r="8" fill="#2ea043"></circle>
-    <rect x="48" y="104" width="180" height="24" rx="8" fill="#1f2937"></rect>
-    <rect x="48" y="142" width="240" height="18" rx="8" fill="#21262d"></rect>
-    <rect x="48" y="176" width="320" height="18" rx="8" fill="#21262d"></rect>
-    <rect x="48" y="214" width="150" height="18" rx="8" fill="#21262d"></rect>
-    <rect x="430" y="104" width="180" height="80" rx="12" fill="#1f2937"></rect>
-    <rect x="628" y="104" width="180" height="80" rx="12" fill="#1f2937"></rect>
-    <rect x="430" y="208" width="378" height="56" rx="12" fill="#1f2937"></rect>
-    <text x="450" y="142" fill="#58a6ff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="600">Core Focus</text>
-    <text x="648" y="142" fill="#58a6ff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="600">Systems</text>
-    <text x="450" y="244" fill="#c9d1d9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18">AI · Backend · Data · IoT</text>
-  </svg>
-</div>
-
-<hr />
 
 ## Visual Direction
 
