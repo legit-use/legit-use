@@ -1,118 +1,187 @@
-# Harsha K
+<!-- Replace with your GitHub username: @legit-use -->
+<!-- Replace with your LinkedIn: https://linkedin.com/in/yourprofile -->
+<!-- Replace with your portfolio: https://yourportfolio.com -->
+<!-- Replace with your email: your.email@example.com -->
+<!-- Replace with your banner image path or URL -->
 
-**Data Science Undergraduate | AI & Machine Learning Enthusiast | Software & IoT Developer**
+<div align="center">
+  <img src="https://via.placeholder.com/1600x420.png?text=Banner+Placeholder" alt="Banner placeholder" width="100%" style="border-radius: 16px;" />
+</div>
 
-I am a Data Science undergraduate passionate about building intelligent systems that solve practical problems. My interests span Artificial Intelligence, Machine Learning, Natural Language Processing, Software Engineering, IoT, and Data Analytics. I enjoy exploring the intersection of software and hardware to create scalable, impactful solutions.
+<p align="center">
+  <svg width="740" height="96" viewBox="0 0 740 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Typing animation">
+    <rect width="740" height="96" rx="12" fill="#0d1117"></rect>
+    <text x="30" y="54" fill="#58a6ff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="600">
+      <tspan>Building systems, models, and practical intelligence</tspan>
+      <animate attributeName="opacity" values="1;0.7;1" dur="2.2s" repeatCount="indefinite" />
+    </text>
+  </svg>
+</p>
 
-I believe in learning through building. Whether it's developing machine learning models, designing multi-agent AI systems, or experimenting with IoT automation, I continuously work on projects that strengthen both theoretical understanding and practical engineering skills.
+<h1 align="center">Engineering with intention</h1>
+<p align="center">
+  Computer Science and Data Science undergraduate<br/>
+  AI Engineer · Software Engineer · Backend Developer · IoT Developer
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/legit-use">GitHub</a>
+  ·
+  <a href="https://linkedin.com/in/yourprofile">LinkedIn</a>
+  ·
+  <a href="https://yourportfolio.com">Portfolio</a>
+  ·
+  <a href="mailto:your.email@example.com">Email</a>
+</p>
 
-## Areas of Interest
+<hr />
 
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- Natural Language Processing
-- Computer Vision
-- Multi-Agent AI Systems
-- IoT & Embedded Systems
-- Backend Development
-- Data Analytics
-- Software Engineering
+## About
 
----
+I work at the intersection of software engineering, machine learning, and systems design. My focus is on building reliable software that can support intelligent products: backend services, data pipelines, predictive systems, and practical AI workflows that are useful beyond demos.
 
-## Technical Skills
+My background is rooted in Computer Science and Data Science, with a strong interest in how modern AI systems are designed, evaluated, and deployed. I care about clarity, maintainability, and performance from the first design decision onward.
+
+<hr />
+
+## Technical Expertise
 
 ### Languages
-- Python
-- Java
-- C
-- SQL
+Python · Java · C · SQL · JavaScript
 
-### AI & Data Science
-- Machine Learning
-- Data Preprocessing
-- Feature Engineering
-- Model Evaluation
-- NLP
-- Predictive Analytics
+### AI and Data
+PyTorch · TensorFlow · Scikit-learn · Pandas · NumPy · OpenCV
 
-### Databases
-- MySQL
-- MongoDB
-
-### Tools & Technologies
-- Git
-- GitHub
-- VS Code
-- Jupyter Notebook
-- Google Colab
-- Linux
-- LaTeX
+### Backend and Systems
+FastAPI · Flask · REST APIs · MySQL · MongoDB
 
 ### Core Computer Science
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-- Theory of Computation
+DSA · DBMS · Operating Systems · Computer Networks · OOP · Theory of Computation
 
----
+### Tools
+Git · GitHub · Linux · VS Code · Docker (learning)
 
-## Current Focus
+<hr />
 
-- Building AI-powered applications
-- Designing multi-agent intelligent systems
-- Exploring LLM applications and AI automation
-- Developing real-world IoT solutions
-- Improving software architecture and system design
-- Strengthening problem-solving and algorithmic thinking
+## Engineering Interests
 
----
+I am especially interested in the design of intelligent systems that combine strong software engineering with modern machine learning. My current interests include:
 
-## Selected Project Domains
+- Multi-Agent Systems
+- Large Language Models and reasoning-oriented applications
+- System Design and scalable backend engineering
+- Distributed Systems and reliable service architecture
+- Computer Vision
+- AI Automation
+- NLP and language-driven products
+- Data-centric engineering with measurable impact
 
-- AI-Based Student Performance Prediction
-- Multi-Agent Knowledge Systems
-- Stylometric Author Identification using NLP
-- Smart IoT Automation Solutions
-- Intelligent Monitoring Systems
-- AI-Powered Data Analytics
+<hr />
 
----
+## Featured Projects
 
-## Learning Goals
+<div align="center">
+  <table>
+    <tr>
+      <td valign="top" width="50%">
+        <strong>AI Student Performance Prediction</strong><br/><br/>
+        Built a predictive pipeline for estimating academic outcomes using structured data and machine learning workflows. The work emphasized feature engineering, evaluation, and a practical understanding of model behavior.
+      </td>
+      <td valign="top" width="50%">
+        <strong>Multi-Agent Knowledge Systems</strong><br/><br/>
+        Explored agent-oriented architectures for organizing, retrieving, and reasoning over information. The focus was on modularity, coordination, and the trade-offs between simplicity and capability.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="50%">
+        <strong>Stylometric Author Identification</strong><br/><br/>
+        Worked on author-style analysis using text features and machine learning. This project strengthened my interest in NLP, feature design, and evaluation under realistic constraints.
+      </td>
+      <td valign="top" width="50%">
+        <strong>Smart IoT Systems</strong><br/><br/>
+        Built systems that connect sensing, control, and monitoring logic in a way that is practical and extensible. The emphasis was on clean interfaces and dependable behavior.
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="50%">
+        <strong>AI Automation</strong><br/><br/>
+        Developed automation-oriented workflows that reduce repetitive tasks through structured logic, integrations, and intelligent decision-making where appropriate.
+      </td>
+      <td valign="top" width="50%">
+        <strong>Backend APIs and Machine Learning Pipelines</strong><br/><br/>
+        Worked on APIs and data processing pipelines that connect models to real applications. This reinforced the importance of clean design, observability, and maintainable deployment patterns.
+      </td>
+    </tr>
+  </table>
+</div>
 
-- Advanced Machine Learning
-- Deep Learning
-- Reinforcement Learning
-- Large Language Models
-- MLOps
-- Cloud Computing
-- Distributed Systems
-- System Design
+<hr />
 
----
+## Current Research / Current Focus
 
-## Engineering Philosophy
+My current focus is on building a stronger foundation for applied AI systems that are technically sound and production-aware. I am spending time on:
 
-I value clean architecture, maintainable code, continuous learning, and practical problem solving. I approach projects with a focus on understanding the underlying concepts before implementation, ensuring solutions remain scalable, efficient, and adaptable.
+- practical LLM applications and prompt-driven workflows
+- agentic system design with clear boundaries and evaluation
+- backend systems that can support intelligent features at scale
+- robust machine learning pipelines for structured and unstructured data
+- intelligent monitoring and analytics for real-world applications
 
----
+The goal is not only to understand models, but to understand how they fit into systems that people actually rely on.
 
-## GitHub Activity
+<hr />
 
-This profile serves as a collection of my academic work, personal projects, experiments, and continuous learning journey in Artificial Intelligence, Data Science, and Software Engineering.
+## Philosophy
 
----
+I believe strong engineering is defined by discipline, not noise. I value clear interfaces, careful abstractions, reliable data handling, and systems that can be reasoned about under pressure.
+
+I prefer to build things that are useful, measurable, and maintainable. In practice, that means writing code that is understandable, testing assumptions seriously, and treating design as an engineering responsibility rather than an afterthought.
+
+<hr />
+
+## Open Source
+
+I am interested in open-source work that is practical, minimal, and well-documented. I tend to value projects that solve real problems in a clear way and leave behind code that others can learn from or extend.
+
+My approach is to contribute with intention: small, thoughtful improvements, readable implementation, and a strong focus on usefulness over hype.
+
+<hr />
 
 ## Connect
 
-I am always interested in collaborating on projects involving AI, Machine Learning, Software Development, Data Science, and IoT.
+If you are working on systems, AI products, applied research, or backend infrastructure, I am interested in connecting.
 
----
+- GitHub: https://github.com/legit-use
+- LinkedIn: https://linkedin.com/in/yourprofile
+- Portfolio: https://yourportfolio.com
+- Email: your.email@example.com
 
-*"Build systems that solve problems, not just projects that compile."*
+<hr />
+
+## GitHub Snapshot
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=legit-use&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=legit-use&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=legit-use&bg_color=0d1117&color=58a6ff&line=79c0ff&point=ffffff&hide_border=true" alt="Contribution graph" />
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=legit-use&style=flat-square&color=0e75b6" alt="Profile views" />
+</div>
+
+<hr />
+
+## Visual Direction
+
+- Fonts: Inter, Segoe UI, SF Pro Text, or IBM Plex Sans
+- Banner style: dark, minimal, geometric, with a subtle technical motif
+- Color palette: deep slate, muted blue, soft cyan, and restrained highlights
+- SVG ideas: line-based architecture diagrams, abstract neural structures, or minimal system flow visuals
+- Typography: concise, structured, and understated rather than decorative
